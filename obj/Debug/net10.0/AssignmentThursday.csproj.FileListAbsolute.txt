@@ -1,0 +1,14 @@
+C:\Users\dell\source\repos\AssignmentThursday\AssignmentThursday\bin\Debug\net10.0\AssignmentThursday.exe
+C:\Users\dell\source\repos\AssignmentThursday\AssignmentThursday\bin\Debug\net10.0\AssignmentThursday.deps.json
+C:\Users\dell\source\repos\AssignmentThursday\AssignmentThursday\bin\Debug\net10.0\AssignmentThursday.runtimeconfig.json
+C:\Users\dell\source\repos\AssignmentThursday\AssignmentThursday\bin\Debug\net10.0\AssignmentThursday.dll
+C:\Users\dell\source\repos\AssignmentThursday\AssignmentThursday\bin\Debug\net10.0\AssignmentThursday.pdb
+C:\Users\dell\source\repos\AssignmentThursday\AssignmentThursday\obj\Debug\net10.0\AssignmentThursday.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dell\source\repos\AssignmentThursday\AssignmentThursday\obj\Debug\net10.0\AssignmentThursday.AssemblyInfoInputs.cache
+C:\Users\dell\source\repos\AssignmentThursday\AssignmentThursday\obj\Debug\net10.0\AssignmentThursday.AssemblyInfo.cs
+C:\Users\dell\source\repos\AssignmentThursday\AssignmentThursday\obj\Debug\net10.0\AssignmentThursday.csproj.CoreCompileInputs.cache
+C:\Users\dell\source\repos\AssignmentThursday\AssignmentThursday\obj\Debug\net10.0\AssignmentThursday.dll
+C:\Users\dell\source\repos\AssignmentThursday\AssignmentThursday\obj\Debug\net10.0\refint\AssignmentThursday.dll
+C:\Users\dell\source\repos\AssignmentThursday\AssignmentThursday\obj\Debug\net10.0\AssignmentThursday.pdb
+C:\Users\dell\source\repos\AssignmentThursday\AssignmentThursday\obj\Debug\net10.0\AssignmentThursday.genruntimeconfig.cache
+C:\Users\dell\source\repos\AssignmentThursday\AssignmentThursday\obj\Debug\net10.0\ref\AssignmentThursday.dll
