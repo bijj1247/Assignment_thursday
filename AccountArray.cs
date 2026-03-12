@@ -3,8 +3,8 @@ using System.Collections.Generic;
 using System.Text;
 
 namespace AssignmentThursday
-{
-    internal class Class1
+{// bank app
+    internal class AccountArray
     {
     }
 }
